@@ -1,0 +1,5 @@
+{
+  "name": "VIRAAT143 - AI Product Shoot Studio",
+  "description": "An AI-powered web application that allows users to create professional product photoshoots by combining a model image, a product image, and creative text prompts. Features style presets, aspect ratio controls, and a futuristic, neon-themed UI with an animated galaxy background.",
+  "requestFramePermissions": []
+}
